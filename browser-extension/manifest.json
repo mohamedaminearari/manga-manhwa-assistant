@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Manga Manhwa Assistant",
+  "version": "0.1",
+  "description": "Make reading foreign manhwa / manga faster, and more accessible.",
+  "permissions": [
+    "activeTab",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Send Image URL"
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
